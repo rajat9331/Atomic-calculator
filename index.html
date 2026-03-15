@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Atomic Calculator</title>
+</head>
+
+<body style="font-family:Arial;text-align:center">
+
+<h2>Atomic Calculator</h2>
+
+Atomic Number:
+<input type="number" id="atomic"><br><br>
+
+Mass Number:
+<input type="number" id="mass"><br><br>
+
+Neutrons:
+<input type="number" id="neutron"><br><br>
+
+<button onclick="findNeutron()">Find Neutrons</button>
+<button onclick="findMass()">Find Mass</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function findNeutron(){
+let a=document.getElementById("atomic").value;
+let m=document.getElementById("mass").value;
+document.getElementById("result").innerHTML="Neutrons = "+(m-a);
+}
+
+function findMass(){
+let a=document.getElementById("atomic").value;
+let n=document.getElementById("neutron").value;
+document.getElementById("result").innerHTML="Mass Number = "+(Number(a)+Number(n));
+}
+
+</script>
+
+</body>
+</html>
